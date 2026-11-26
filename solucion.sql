@@ -79,3 +79,28 @@ DELIMITER ;
 
 
 
+/*
+====================================================
+ Ejercicio 2: Subir los salarios de un departamento
+====================================================
+*/
+
+-- Procedimiento p_raise_department_salaries
+
+DELIMITER //
+CREATE OR REPLACE PROCEDURE p_raise_department_salaries (
+	IN p_department_id INT,
+   p_percentage DOUBLE
+)
+BEGIN
+
+END //
+DELIMITER ;
+
+
+-- Función f_seniority
+
+
+
+
+
